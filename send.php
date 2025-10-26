@@ -253,7 +253,7 @@ button.primary:hover {
 <div class="notes-layer" id="notes-layer"></div>
 
 <header class="header">
-  <h1 data-text="Send Confession">💌 Send Confession</h1>
+  <h1>💌 Send Confession</h1>
   <p style="opacity:.85;margin-top:6px;">Send your secret anonymously!</p>
 </header>
 

@@ -176,7 +176,7 @@ h1::after { left:-2px; text-shadow:-2px 0 #ff3bff; animation:gl2 2.8s infinite l
 <div class="notes-layer" id="notes-layer"></div>
 
 <header class="header">
-  <h1 data-text="Confusion Wall">Confusion Wall</h1>
+  <h1>Confusion Wall</h1>
   <p style="opacity:.85;margin-top:6px;">to confess or to confuse?</p>
 </header>
 
